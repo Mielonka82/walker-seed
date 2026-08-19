@@ -1,0 +1,37 @@
+{
+  "ablation": {
+    "behavioral_equal": true,
+    "history_equal": false,
+    "n10": 2,
+    "off": {
+      "bh": "8ea90aaffc3984415861f8ee368d22ce3bee63f155b321bfe4b5f2d85ee784fb",
+      "day": 11,
+      "hh": "ebaa8b7dad128bbd61ff23ff1941e30e88342887b38b1479ab12f857fadcec19"
+    },
+    "on": {
+      "bh": "8ea90aaffc3984415861f8ee368d22ce3bee63f155b321bfe4b5f2d85ee784fb",
+      "day": 11,
+      "hh": "2f86a1242acbc9338c0dc448426eb375efcff2f7a0bd11b1de82c9596e54f8a7"
+    },
+    "path": "/tmp/walker_seed_test_d_a09bhg/r/experiments/ablate_x2_000009_1787141496",
+    "route_diff_days": 0,
+    "start_day": 9,
+    "target": "x2"
+  },
+  "day": 9,
+  "ok": true,
+  "r": {
+    "active": 10,
+    "total": 14
+  },
+  "replay": {
+    "behavioral_equal": true,
+    "history_equal": true,
+    "n10": 2,
+    "path": "/tmp/walker_seed_test_d_a09bhg/r/experiments/replay_000009_1787141496",
+    "rows_equal": true,
+    "start_day": 9,
+    "state_equal": true
+  },
+  "w": 3
+}

@@ -1,0 +1,80 @@
+WALKER SEED COMMUNITY LICENSE v1.0
+
+Copyright (c) 2026 Sebastian Kostrzewa. All rights reserved except as expressly granted below.
+
+1. DEFINITIONS
+
+"Software" means Walker Seed, including the source code, copies, modifications, and derivative works based on it.
+
+"Individual" means a natural person acting solely on their own behalf and not on behalf of, for the benefit of, or as part of the activities of a Business.
+
+"Noncommercial Organization" means a charitable organization, educational institution, public research organization, public-interest organization, or government institution that is not operated for private commercial profit.
+
+"Community User" means an Individual or Noncommercial Organization.
+
+"Business" means any company, corporation, partnership, limited liability entity, sole proprietorship, commercial organization, employer, client, consultancy, contractor organization, startup, or other person or entity carrying on trade, business, professional services, or revenue-generating activity.
+
+"Commercial Use" means any use of the Software by a Business or any use that is performed on behalf of, for the benefit of, in connection with, or in anticipation of a Business, paid service, commercial product, commercial research, client work, employment activity, monetized service, or other revenue-generating activity.
+
+2. COMMUNITY LICENSE GRANT
+
+Subject to this License, a Community User is granted a worldwide, royalty-free, non-exclusive, non-transferable license to:
+
+(a) use and run the Software for personal, educational, research, experimental, hobby, and other non-commercial purposes;
+(b) inspect and study the Software;
+(c) modify the Software and create derivative works for those permitted purposes; and
+(d) copy and redistribute the Software or permitted derivative works, provided that every redistributed copy includes this License, preserves the copyright notice, and does not offer broader rights than this License grants.
+
+3. BUSINESS AND COMMERCIAL USE REQUIRES A SEPARATE LICENSE
+
+No Business receives a right to use the Software under this Community License.
+
+Commercial Use is not permitted under this Community License.
+
+Without a separate written commercial license from the copyright holder, you may not use the Software:
+
+(a) within or on behalf of a Business;
+(b) for an employer, client, customer, contractor, consultancy, startup, or commercial organization;
+(c) as part of a product, service, platform, internal business process, paid research activity, or commercial proof of concept;
+(d) to provide paid or monetized services;
+(e) to train, operate, evaluate, develop, improve, or support a commercial system or product; or
+(f) in any activity intended to produce direct or indirect commercial advantage.
+
+A Business wishing to use the Software must obtain a separate commercial license or other written permission from the copyright holder.
+
+4. REDISTRIBUTION AND MODIFICATIONS
+
+Permitted redistribution under Section 2 must:
+
+(a) include this License in full;
+(b) retain all copyright and legal notices;
+(c) clearly identify material modifications made by the redistributor; and
+(d) remain subject to this License unless the copyright holder grants different terms in writing.
+
+You may not relicense the Software or a derivative work under terms that permit Business or Commercial Use without authorization from the copyright holder.
+
+5. NO TRADEMARK LICENSE
+
+This License does not grant permission to use the names "Walker Seed", "Walker", project logos, or other trademarks except as reasonably necessary to identify the Software and describe compatibility or origin.
+
+6. NO IMPLIED RIGHTS
+
+No rights are granted except those expressly stated in this License. Ownership of the Software and all rights not expressly granted remain with the copyright holder.
+
+7. TERMINATION
+
+Your rights under this License terminate automatically if you materially violate its terms. The copyright holder may reinstate those rights in writing after the violation has been cured.
+
+8. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+9. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER WILL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR RELATED TO THE SOFTWARE OR ITS USE.
+
+10. COMMERCIAL LICENSING
+
+Commercial rights are available separately from the copyright holder. See COMMERCIAL_LICENSE.md in the repository.
+
+This is a source-available license with a Business and Commercial Use restriction. It is not an OSI-approved open-source license.
